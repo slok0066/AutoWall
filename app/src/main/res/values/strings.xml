@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AutoWall</string>
+    <string name="app_description">Automatic Wallpaper Changer - Schedule daily or interval-based wallpaper rotation for your home and lock screen</string>
+    <string name="short_description">Auto-rotate wallpapers on schedule</string>
+</resources>
